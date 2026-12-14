@@ -1,6 +1,6 @@
 ---
 name: "itg-integration"
-description: "Integrate the ITG (InTheGame) SDK into a host video app on any supported platform — HTML5/Smart TV, Android TV & Mobile, Apple TV & iOS, Roku, Flutter, React Native. Use when the user asks to add, integrate, set up or install ITG, InTheGame, ITG SDK, pause ads or overlay ads in their app. Collects the account inputs, reads the live ITG Developer Guide, writes the integration, and verifies it with the user — against the account's built-in test channel through the ITG Admin MCP when it is connected."
+description: "Integrate the ITG (InTheGame) SDK into a host video app on any supported platform — HTML5/Smart TV, Android TV & Mobile, Apple TV & iOS, Roku. Use when the user asks to add, integrate, set up or install ITG, InTheGame, ITG SDK, pause ads or overlay ads in their app. Collects the account inputs, reads the live ITG Developer Guide, writes the integration, and verifies it with the user — against the account's built-in test channel through the ITG Admin MCP when it is connected."
 ---
 
 # ITG SDK Integration
@@ -295,8 +295,9 @@ turned it on. Tell the user it is done. List any account change you made at thei
 | Android TV, Fire TV & Android mobile | `platforms/android.md` |
 | Apple TV & iOS | `platforms/apple.md` |
 | Roku | `platforms/roku.md` |
-| Flutter (Android & iOS) | `platforms/flutter.md` — native integration; also read `android.md` and `apple.md` |
-| React Native (Expo, Android & iOS) | `platforms/react-native.md` — native integration; also read `android.md` and `apple.md` |
+
+Any other platform or framework (for example Flutter or React Native) is not covered by this skill: tell the
+user so and send them to ITG support. Do not adapt another platform's file.
 
 Every platform file has the same sections: guide pages (including Known issues and Verify) · extra questions ·
 how to detect the setup · loading the SDK · player (path, container, fullscreen, PiP) · remote and focus ·

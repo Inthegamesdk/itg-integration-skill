@@ -2,7 +2,7 @@
 
 A skill for AI coding agents that integrates the [InTheGame (ITG)](https://inthegame.io) SDK into your video app. Ask your agent to "integrate ITG into this app" and it asks for the few inputs it needs, reads the live ITG Developer Guide, writes the integration, and checks it with you.
 
-Supported platforms: HTML5 / Smart TV, Android TV & Mobile, Apple TV & iOS, Roku, Flutter, React Native.
+Supported platforms: HTML5 / Smart TV, Android TV & Mobile, Apple TV & iOS, Roku.
 
 ## What you need
 

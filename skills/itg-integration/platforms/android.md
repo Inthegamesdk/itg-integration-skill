@@ -10,7 +10,7 @@ Covers: Android TV, Fire TV, Android phones and tablets (Kotlin/Java, Views or C
 ## Android rules: host controls and input
 
 `SKILL.md` defers to this file for remote, focus, Back, PiP and control handling. These rules apply to Android
-Views and Compose, including the Android side of Flutter and React Native.
+Views and Compose.
 
 - **Preserve host controls:** never hide or disable player controls, dismiss playback dialogs, or suppress
   host input just because ITG content appears. Do not use ad-visibility callbacks or polling for this.

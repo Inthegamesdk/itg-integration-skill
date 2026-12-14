@@ -9,7 +9,7 @@
     {
       "name": "itg-integration",
       "source": "./",
-      "description": "Integrate the ITG SDK into a video app on HTML5/Smart TV, Android, Apple TV & iOS, Roku, Flutter or React Native"
+      "description": "Integrate the ITG SDK into a video app on HTML5/Smart TV, Android, Apple TV & iOS or Roku"
     }
   ]
 }
