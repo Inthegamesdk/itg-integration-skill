@@ -18,7 +18,7 @@ Supported platforms: HTML5 / Smart TV, Android TV & Mobile, Apple TV & iOS, Roku
 /plugin install itg-integration@inthegame
 ```
 
-To get later versions: `/plugin marketplace update inthegame`.
+To get later versions, run `/plugin marketplace update inthegame`. To get them automatically, open `/plugin`, go to **Marketplaces**, select `inthegame` and turn on auto-update.
 
 ### Cursor, Codex, GitHub Copilot and other agents
 
@@ -26,11 +26,11 @@ To get later versions: `/plugin marketplace update inthegame`.
 npx skills add Inthegamesdk/itg-integration-skill
 ```
 
-The installer finds the coding agents on your machine and installs the skill for them.
+The installer finds the coding agents on your machine and installs the skill for them. To get later versions, run `npx skills update`.
 
 ### Manual
 
-Copy `skills/itg-integration` into your agent's skills folder, for example `~/.claude/skills/` for Claude Code.
+Copy `skills/itg-integration` into your agent's skills folder, for example `~/.claude/skills/` for Claude Code. Copy it again to get a later version.
 
 ## Use
 
