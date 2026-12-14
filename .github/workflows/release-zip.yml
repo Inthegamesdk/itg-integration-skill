@@ -1,0 +1,30 @@
+name: Attach skill zip to release
+
+# When a release is published, zip the skill folder and attach it to that release.
+# The zip is always built from the repo files, so there is nothing to maintain by hand.
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  attach-zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name }}
+
+      - name: Build itg-integration.zip
+        run: |
+          cd skills
+          zip -r ../itg-integration.zip itg-integration
+
+      - name: Attach to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$TAG" itg-integration.zip --clobber
