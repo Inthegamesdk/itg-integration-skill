@@ -28,11 +28,6 @@ npx skills add Inthegamesdk/itg-integration-skill
 
 The installer finds the coding agents on your machine and installs the skill for them.
 
-### Claude.ai
-
-1. Download `itg-integration.zip` from the latest [release](https://github.com/Inthegamesdk/itg-integration-skill/releases).
-2. In Claude.ai, open **Settings › Skills** and upload the zip.
-
 ### Manual
 
 Copy `skills/itg-integration` into your agent's skills folder, for example `~/.claude/skills/` for Claude Code.
