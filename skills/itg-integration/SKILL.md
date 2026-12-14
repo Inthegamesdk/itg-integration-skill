@@ -68,18 +68,24 @@ Run the five steps in order. Do not skip ahead to code.
 ### 1. Collect inputs
 
 Take a first look at the code (detection in step 2 can run first), then ask for everything below in
-**one message**, not one question at a time. **Never invent, guess or placeholder an ID.** If the user does
-not have one, stop and tell them where to get it (ITG Admin Panel, or ITG support).
+**one message**, not one question at a time. **Never invent, guess or placeholder an ID.** If you cannot
+read an ID from the account and the user does not have it, stop and tell them where to get it (ITG Admin
+Panel, or ITG support).
 
 If the user leaves a question unanswered, or asked you to build without questions, you may use the default
 named below for it — but before writing any code, send one message that lists every default you assumed
 (ad units, home screen, slug scheme, virtual channels, `vars`, plugins, analytics forwarding) so the user can
-correct it. The account ID has no default. Never ask the user for an SDK package, script or library location:
+correct it. The account ID has no default: it comes from the account or from the user. Never ask the user for an SDK package, script or library location:
 it always comes from the guide (step 4).
 
-**Required — the user supplies these**
+**Required**
 
-- **ITG account ID** — Admin Panel → account settings, or ITG support.
+- **ITG account ID.**
+  - **MCP path:** do not ask. Read the account the user is signed in to through the MCP and take its ID.
+    Tell the user the account name and ID you will use, so they can correct you. If the user can reach more
+    than one account, list them and ask which one this app belongs to. If the MCP does not return the
+    account, ask as on the fallback.
+  - **Fallback:** the user supplies it — Admin Panel → account settings, or ITG support.
 - **The verification channel.**
   - **MCP path:** do not ask. Read `itg-test` through the MCP and confirm it exists and is active, then list
     its signals. If the account has no `itg-test`, tell the user and use the fallback below.

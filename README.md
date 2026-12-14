@@ -6,8 +6,8 @@ Supported platforms: HTML5 / Smart TV, Android TV & Mobile, Apple TV & iOS, Roku
 
 ## What you need
 
-- An ITG account and your account ID.
-- Recommended: the ITG Admin MCP server, `https://mcp.inthegame.io/mcp`, added to your agent. With it, the agent can read your channels and confirm from your account's reports that the test build reached ITG. Without it, the skill still works and asks you for the channel details instead.
+- An ITG account.
+- Recommended: the ITG Admin MCP server, `https://mcp.inthegame.io/mcp`, added to your agent. With it, the agent can read your account ID and channels and confirm from your account's reports that the test build reached ITG. Without it, the skill still works and asks you for the account ID and channel details instead.
 
 ## Install
 
@@ -45,7 +45,7 @@ Open your app's project in your agent and ask:
 
 The agent then:
 
-1. Asks for your account ID, channel slug and the options that apply to your app, and lists every default it will use.
+1. Reads your account ID through the MCP, or asks you for it, then asks for the channel slug and the options that apply to your app and lists every default it will use.
 2. Reads the ITG Developer Guide for your platform. The guide always describes the latest SDK, so the skill does not need an update for each SDK release.
 3. Writes the integration code in your project.
 4. Helps you run a test build and confirms the integration works.
