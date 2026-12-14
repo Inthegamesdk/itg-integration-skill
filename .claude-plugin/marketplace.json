@@ -1,0 +1,15 @@
+{
+  "name": "inthegame",
+  "description": "InTheGame (ITG) skills for coding agents",
+  "owner": {
+    "name": "InTheGame",
+    "email": "support@inthegame.io"
+  },
+  "plugins": [
+    {
+      "name": "itg-integration",
+      "source": "./",
+      "description": "Integrate the ITG SDK into a video app on HTML5/Smart TV, Android, Apple TV & iOS, Roku, Flutter or React Native"
+    }
+  ]
+}

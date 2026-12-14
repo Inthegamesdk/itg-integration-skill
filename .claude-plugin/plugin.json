@@ -1,0 +1,10 @@
+{
+  "name": "itg-integration",
+  "description": "Integrate the ITG SDK into a video app on HTML5/Smart TV, Android, Apple TV & iOS, Roku, Flutter or React Native",
+  "version": "1.0.0",
+  "author": {
+    "name": "InTheGame",
+    "email": "support@inthegame.io"
+  },
+  "homepage": "https://inthegame.gitbook.io/inthegame-docs"
+}
