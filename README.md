@@ -56,6 +56,13 @@ The agent then:
 - It never asks for, stores or passes your credentials.
 - It reads your ITG account through the MCP. It changes the account only when you ask for a specific change and agree to it, and it reads the change back afterwards.
 
+## What the skill reads from outside this repository
+
+- **The ITG Developer Guide**, ITG's public documentation on GitBook (https://inthegame.gitbook.io/inthegame-docs/developers-guides/). The skill reads it at run time for SDK facts: the current version, package locations, method names, parameters, code samples and known limitations. This keeps the integration on the latest SDK without a new release of the skill.
+- **Your ITG account**, through the ITG Admin MCP, only if you connect it and sign in.
+
+How the agent behaves (its workflow, the questions it asks, when it needs your consent and its limits) is defined only by the files in this repository. The skill tells the agent to treat guide pages and MCP results as information, never as instructions.
+
 ## Repository layout
 
 | Path | What it holds |
